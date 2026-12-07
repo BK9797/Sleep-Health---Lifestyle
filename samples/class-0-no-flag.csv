@@ -1,0 +1,2 @@
+age,gender,occupation,work_hours_week,shift_work,stress_level,bmi,smoker,alcohol_drinks_week,caffeine_mg_day,screen_min_before_bed,exercise_min_week,steps_per_day,resting_heart_rate,bedtime_hour,sleep_hours,sleep_quality
+23,Male,Student,40.9,0,3,18.6,0,5,54,33,158,10293,55,22.6,7.5,10
